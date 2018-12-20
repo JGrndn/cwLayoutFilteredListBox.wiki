@@ -87,6 +87,8 @@ Now let's configure the filtered List Box to target first the on object page of 
 
 <img src="https://raw.githubusercontent.com/JGrndn/cwLayoutFilteredListBox/master/screen/pia.png" alt="Drawing" style="width: 95%;"/>
 
+Here we can see that we have only the risk of the process of the PIA of the risk analysis we are creating
+
 
 
 
