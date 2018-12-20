@@ -71,5 +71,22 @@ If you want to only have one level of selection, you can leave blank the option 
 <img src="https://raw.githubusercontent.com/JGrndn/cwLayoutFilteredListBox/master/screen/oneleve.png" alt="Drawing" style="width: 95%;"/>
 
 
+## Advanced PIA Exemple
+
+Here we have the following metamodel.
+
+<img src="https://raw.githubusercontent.com/JGrndn/cwLayoutFilteredListBox/master/screen/meta.png" alt="Drawing" style="width: 95%;"/>
+
+We want to create risk analysis from the pia page using the table complexe. But this risk analysis can only be associate to a risk of the processus of the pia.
+
+Let's first configure the table complexe, we will use the table complexe to use a page starting with z_ so we won't see it on the regular risk analysis page.
+
+<img src="https://raw.githubusercontent.com/JGrndn/cwLayoutFilteredListBox/master/screen/tableComplexe.png" alt="Drawing" style="width: 95%;"/>
+
+Now let's configure the filtered List Box to target first the on object page of the PIA from where the risk analysis was created. And let's select the Process as the first level and of course the risk as second level
+
+<img src="https://raw.githubusercontent.com/JGrndn/cwLayoutFilteredListBox/master/screen/pia.png" alt="Drawing" style="width: 95%;"/>
+
+
 
 
