@@ -60,3 +60,14 @@ Label for the 2nd filter, in your exemple City
 ## zPage Convention
 
 This layout will automatically hide the objectPage that start with "z_", you won't see them inside your objectPages and if you go on them, you will only see the data of this page, no access to the other
+
+
+## Using only one selector
+
+If you want to only have one level of selection, you can leave blank the option Label for the drop down and Node ID of the data to use as filter.
+
+<img src="https://raw.githubusercontent.com/JGrndn/cwLayoutFilteredListBox/master/screen/oneleve.png" alt="Drawing" style="width: 95%;"/>
+
+
+
+
