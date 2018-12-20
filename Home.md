@@ -57,5 +57,6 @@ Indicate the Node ID that will contain the data for the 2nd filter (the layout s
 
 Label for the 2nd filter, in your exemple City
 
+## zPage Convention
 
-
+This layout will automatically hide the objectPage that start with "z_", you won't see them inside your objectPages and if you go on them, you will only see the data of this page, no access to the other
