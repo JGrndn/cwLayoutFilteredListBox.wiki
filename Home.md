@@ -19,6 +19,8 @@ Allow you to filter data when in edit mode, according others view set up, this a
 
 You can also make a preselection for exemple we want to associate a city to a process. We first select the country, then we selected the city asociated to the country. This help performance cause we load only the city that are associated to the selected country.
 
+This Layout cannot create associated object, use the standard listbox
+This layout support the custom display string, it need to be filled in 1st and 2nd Filter Data View
 ## Screen Shot
 
 <img src="https://raw.githubusercontent.com/JGrndn/cwLayoutFilteredListBox/master/screen/preview.png" alt="Drawing" style="width: 95%;"/>
